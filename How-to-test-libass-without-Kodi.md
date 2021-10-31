@@ -1,18 +1,18 @@
-In case you need to test libass features externally from the Kodi system, you can prepare a special environment, where a script will use libass library to generate an image of the desired subtitle as PNG image format. This guide is specifically for use with Windows 64bit. In the following instructions use of the library from upstream sources will be considered.
+If you need to test the libass features externally to Kodi, you can prepare a special environment in which a script will use the libass library to generate an image of the desired subtitle as a PNG. This guide is specifically for use with Windows 64bit. For the purposes of these instructions, we will use the library from upstream sources.
 
 
 ## 1. Prerequisites
 
-To build and run the libass script is needed:
+To build and run the libass script, you will require:
 
 - [MSYS2 MinGW 64bit](https://www.msys2.org/)
 - [GIT for Windows](https://gitforwindows.org/)
 
 ## 2. Preparing the environment
 
-Open MSYS2 shell **at 64bit** from Windows menu, now all the following commands must be run in the shell.
+Open MSYS2 shell **at 64bit** from the Windows menu; from now on, all following commands must be run in the shell.
 
-Install the toolchains at 64 bit:
+Install the toolchains as 64 bit:
 ```
 pacman -S mingw-w64-x86_64-toolchain
 ```
@@ -22,7 +22,7 @@ Install the dependencies:
 pre="mingw-w64-x86_64"; pacman --noconfirm -S automake autoconf nasm make git $pre-libtool $pre-pkg-config $pre-gcc $pre-fribidi $pre-freetype $pre-harfbuzz $pre-fontconfig $pre-libpng
 ```
 
-Clone libass master branch:
+Clone the libass master branch:
 ```
 git clone https://github.com/libass/libass.git libass-upstream
 ```
@@ -32,7 +32,7 @@ Open the new libass directory:
 cd libass-upstream
 ```
 
-Build libass library:
+Build the libass library:
 ```
 ./autogen.sh && ./configure && make -j 6 && make install
 ```
@@ -42,7 +42,7 @@ Return to the main directory:
 cd..
 ```
 
-Save the libass script that can be found below this page, as `manual_test.c`, and place it to the MSYS2 user home directory:<br/>
+Copy the libass script code (below) and save it as `manual_test.c` in the MSYS2 user home directory:<br/>
 The path will be similar to this: `C:\msys64\home\[your user name]\manual_test.c`
 
 ## 3. Build and run the script
@@ -57,8 +57,8 @@ Run the script:
 ./manual_test.exe
 ```
 
-You should now find the rendered image in the root user directory with the name of `test_output_frame.png` which you can open with any image viewer.
-The script uses a fixed timestamp, so the timing of the subtitles will have to be adapted according to your needs. Every time you edit the script file you will have to re-compile it before run it.
+You should now find the rendered image in the root user directory with the name of `test_output_frame.png`; you can open this with any image viewer.
+The script uses a fixed timestamp, so the timing of the subtitles will have to be adapted according to your needs. Note that every time you edit the script file you will have to re-compile it before running again.
 
 ## 4. Libass test script
 <details>
