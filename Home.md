@@ -1,4 +1,4 @@
-This is a special libass for Window builds that integrate some optimizations
+This is a special libass for Windows builds that integrate some optimizations
 
 Main changes:
 - Add cmake integration
