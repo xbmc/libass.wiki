@@ -1,4 +1,4 @@
-In case you need to test libass features externally from the Kodi system, you can prepare a special environment, where a script will use libass library to generate an image of the desired subtitle as PNG image format. This guide is specifically for use with Windows 64bit.
+In case you need to test libass features externally from the Kodi system, you can prepare a special environment, where a script will use libass library to generate an image of the desired subtitle as PNG image format. This guide is specifically for use with Windows 64bit. In the following instructions use of the library from upstream sources will be considered.
 
 
 ## 1. Prerequisites
