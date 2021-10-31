@@ -7,7 +7,7 @@ for development or debugging purposes, you can compile the library yourself, to 
 
 Follow Windows documentation available in Kodi repository (https://github.com/xbmc/xbmc/blob/master/docs/README.Windows.md) **until to point 3 included (Get the source code)**.
 
-Follow the **point 4 (Set up the build environment)** until to the step to download the dependencies, and _skip all other steps_ (download and setup the build environment for libraries / build FFmpeg).
+Follow the **point 4 (Set up the build environment)** until to the step to download the dependencies, and _skip all other steps_ ("download and setup the build environment for libraries" and "build FFmpeg").
 
 ## 2. Build libass manually
 
