@@ -29,12 +29,12 @@ Set up the build environment. libass can be built as a normal 32-bit or 64-bit, 
 
 Configure build for 64bit:
 ```
-cmake -G "Visual Studio 16 2019" -A x64 -T host=x64 -DCMAKE_INSTALL_PREFIX=%userprofile%\kodi\project\BuildDependencies\x64 -S . -B build-lib
+cmake -G "Visual Studio 16 2019" -A x64 -T host=x64 -DCMAKE_INSTALL_PREFIX=%userprofile%\kodi\project\BuildDependencies\x64 -DBUILD_SHARED_LIBS=1 -S . -B build-lib
 ```
 
 Or configure build for 32bit:
 ```
-cmake -G "Visual Studio 16 2019" -A x32 -T host=x64 -DCMAKE_INSTALL_PREFIX=%userprofile%\kodi\project\BuildDependencies\x64 -S . -B build-lib
+cmake -G "Visual Studio 16 2019" -A x32 -T host=x64 -DCMAKE_INSTALL_PREFIX=%userprofile%\kodi\project\BuildDependencies\x64 -DBUILD_SHARED_LIBS=1 -S . -B build-lib
 ```
 
 **For Visual Studio 2017:**
@@ -61,16 +61,6 @@ You can get the built library files by opening the folder
 `%userprofile%\libass\build-lib\Debug\`
 or
 `%userprofile%\libass\build-lib\Release\`
-
-**NOTE:** If there are no built files in the libass folder, open `CMakeLists.txt` then edit the line
-```
-add_library(libass
-```
-to
-```
-add_library(libass SHARED
-```
-and run the build again.
 
 To test your built libass, replace the existing library that can be found in the main Kodi directory.
 
