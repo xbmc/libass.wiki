@@ -65,3 +65,5 @@ or
 To test your built libass, replace the existing library that can be found in the main Kodi directory.
 
 **NOTE:** In case of API changes in libass _includes_ files, you will need to update the relative _includes_ files in the Kodi sources directory, and then make an appropriate build of Kodi to test your self-built libass.
+
+**NOTE 2:** If when building compiler return an _error cannot open_ `C:\code\kodi-deps\package\x64\freetype\lib\freetype.lib` file, then open in your sources folder `build-lib\libass.vcxproj` file with an text editor and remove all paths occurrences. Save and rebuild. This happens due to Kodi prebuild libraries builded on a different machine.
