@@ -12,13 +12,10 @@ To build and run the libass script, you will require:
 
 Open MSYS2 shell **at 64bit** from the Windows menu; from now on, all following commands must be run in the shell.
 
-Install the toolchains as 64 bit:
+Install the toolchains and required packages:
 ```
 pacman -S mingw-w64-x86_64-toolchain
-```
-
-Install the dependencies:
-```
+pacman -S libtool
 pre="mingw-w64-x86_64"; pacman --noconfirm -S automake autoconf nasm make git $pre-libtool $pre-pkg-config $pre-gcc $pre-fribidi $pre-freetype $pre-harfbuzz $pre-fontconfig $pre-libpng
 ```
 
